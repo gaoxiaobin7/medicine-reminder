@@ -1,0 +1,9 @@
+{
+  "name": "药时提醒",
+  "short_name": "药时提醒",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7fbfa",
+  "theme_color": "#0f766e",
+  "description": "一个保存在浏览器本地的定时吃药提醒程序。"
+}
